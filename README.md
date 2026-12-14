@@ -2,6 +2,11 @@
 
 Inference engines, quantization, and evaluation tooling for open-weight models on local hardware.
 
+### Releases
+
+- [**Qwen4-35B-A3B-Hadrian-Compact-IQ4**](https://huggingface.co/HadrianLabs/Qwen4-35B-A3B-Hadrian-Compact-IQ4-GGUF) — 29.91 GiB universal GGUF (`llama.cpp`, Ollama, LM Studio) with full 20B Engram table and 1M context intact.
+- [`hadrian-labs/evals`](https://github.com/hadrian-labs/evals) — OpenAI-compatible evaluation harness (GPQA Diamond, HumanEval, MATH-500) and public benchmark ledger.
+
 ### Upstream
 
 - [`jesdga95/basalt#2392`](https://github.com/jesdga95/basalt/pull/2392) — Fix CUDA 13.2 `cicc` miscompilation in `IQ1_S` MMQ/MMVQ kernels (+22.1% prefill).
