@@ -4,6 +4,7 @@ Inference engines, quantization, and evaluation tooling for open-weight models o
 
 ### Releases
 
+- [**Inkling-2-Mini-Hadrian-Compact**](https://huggingface.co/HadrianLabs/Inkling-2-Mini-Hadrian-Compact-GGUF) — 11.97 GiB universal GGUF (`llama.cpp`, Ollama, LM Studio) that fits completely in 16 GB VRAM with full 1M context intact.
 - [**Qwen4-35B-A3B-Hadrian-Compact-IQ4**](https://huggingface.co/HadrianLabs/Qwen4-35B-A3B-Hadrian-Compact-IQ4-GGUF) — 29.91 GiB universal GGUF (`llama.cpp`, Ollama, LM Studio) with full 20B Engram table and 1M context intact.
 - [`hadrian-labs/evals`](https://github.com/hadrian-labs/evals) — OpenAI-compatible evaluation harness (GPQA Diamond, HumanEval, MATH-500) and public benchmark ledger.
 
