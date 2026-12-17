@@ -13,7 +13,6 @@ Independent AI lab in New Zealand building Blackwell-native inference engines, h
 
 - [**Qwen4-35B-A3B-Hadrian-Blackwell-V2 (Aether)**](https://huggingface.co/HadrianLabs/Qwen4-35B-A3B-Hadrian-Blackwell-V2-Aether): `31.97 GiB` Blackwell-native `.aether` release beating standard 4-bit NVFP4 across all core benchmarks (`+3.00 pp` MATH-500 `p=0.040`, `-6.9%` BF16 OOD KLD), with `100%` (`45/45`) `128K` NIAH recall, `85.98%` HumanEval+, `92.5%` JSON/Tool-Calling, and `196-264 tok/s` decode / `8,190 tok/s` cold prefill on a single 16 GB RTX 5060 Ti.
 - [**Qwen4-35B-A3B-Hadrian-Compact-IQ4**](https://huggingface.co/HadrianLabs/Qwen4-35B-A3B-Hadrian-Compact-IQ4-GGUF): `29.91 GiB` universal GGUF (`llama.cpp`, Ollama, LM Studio) with the full 20B Engram table and 1M context intact.
-- [**Inkling-2-Mini-Hadrian-Compact**](https://huggingface.co/HadrianLabs/Inkling-2-Mini-Hadrian-Compact-GGUF): `11.97 GiB` universal GGUF (`llama.cpp`, Ollama, LM Studio) fitting completely inside 16 GB VRAM with full 1M context intact.
 
 ### Upstream
 
