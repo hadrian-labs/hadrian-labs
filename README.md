@@ -2,8 +2,6 @@
   <img src="assets/hadrian-labs-banner.png" alt="Hadrian Labs" width="100%">
 </p>
 
-# Hadrian Labs
-
 Independent AI lab in New Zealand building Blackwell-native inference engines, high-retention quantizations, and open evaluation tooling for local hardware.
 
 ### Inference Engine & Tooling
