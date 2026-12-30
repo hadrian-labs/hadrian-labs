@@ -16,7 +16,7 @@
 
 | | |
 | :--- | :--- |
-| [**Aether**](https://github.com/hadrian-labs/aether)<br>`v1.2.0` | The engine that runs our `.aether` models on RTX 50-series cards, on Windows and Linux. Apps that use the OpenAI or Anthropic API can connect to it. A fork of [Basalt](https://github.com/jesdga95/basalt). |
+| [**Aether**](https://github.com/hadrian-labs/aether)<br>`v1.2.1` | The engine that runs our `.aether` models on RTX 50-series cards, on Windows and Linux. Apps that use the OpenAI or Anthropic API can connect to it. A fork of [Basalt](https://github.com/jesdga95/basalt). |
 | [**Evals**](https://github.com/hadrian-labs/evals)<br>`v2.2` | Did the compressed model get worse, and is the difference real? Works with any OpenAI-compatible server. |
 | [**Models**](https://github.com/hadrian-labs/models) | All our models, with sizes, results and download commands. |
 
@@ -41,6 +41,7 @@ The RTX 50-series models run in [Aether](https://github.com/hadrian-labs/aether)
 
 ## What's new
 
+- **30 December 2026:** [Aether v1.2.1](https://github.com/hadrian-labs/aether/releases/tag/v1.2.1) fixes DeepSeek not loading on some Windows PCs.
 - **30 December 2026:** [Aether v1.2.0](https://github.com/hadrian-labs/aether/releases/tag/v1.2.0) runs [DeepSeek V4.1 Flash](https://huggingface.co/HadrianLabs/DeepSeek-V4.1-Flash-1214-Aether) on one 16 GB card. It installs with one line, and `aether start` guides you to a running model.
 - **27 December 2026:** [Aether v1.1.0](https://github.com/hadrian-labs/aether/releases/tag/v1.1.0) runs [NemoChonk Nano 95B](https://huggingface.co/HadrianLabs/NemoChonk-Nano-95B-A7B-Aether), a 95-billion-parameter model, on one 16 GB card, and Muse Glimmer now reads pictures.
 - **26 December 2026:** [Evals v2.2](https://github.com/hadrian-labs/evals) marks maths answers more fairly. We corrected the scores on five model pages, including one claim that no longer held.
