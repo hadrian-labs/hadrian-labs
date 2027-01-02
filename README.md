@@ -16,7 +16,7 @@
 
 | | |
 | :--- | :--- |
-| [**Aether**](https://github.com/hadrian-labs/aether)<br>`v1.2.1` | The engine that runs our `.aether` models on RTX 50-series cards, on Windows and Linux. Apps that use the OpenAI or Anthropic API can connect to it. A fork of [Basalt](https://github.com/jesdga95/basalt). |
+| [**Aether**](https://github.com/hadrian-labs/aether)<br>`v1.2.2` | The engine that runs our `.aether` models on RTX 50-series cards, on Windows and Linux. Apps that use the OpenAI or Anthropic API can connect to it. A fork of [Basalt](https://github.com/jesdga95/basalt). |
 | [**Evals**](https://github.com/hadrian-labs/evals)<br>`v2.2` | Did the compressed model get worse, and is the difference real? Works with any OpenAI-compatible server. |
 | [**Models**](https://github.com/hadrian-labs/models) | All our models, with sizes, results and download commands. |
 
